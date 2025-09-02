@@ -1,0 +1,2 @@
+office365-rest-python-client==2.5.13
+python-dotenv==1.0.1
